@@ -1,7 +1,7 @@
 # Reproducibility package — Activation-grade-scheduled predictive control for battery–supercapacitor EV energy management
 
 Vo Thanh Ha, Nguyen Van Hai, Vo Quang Vinh, Nguyen Duy Trung. Version 1.0 (December 2026).
-Accompanies the manuscript submitted to *Scientific Reports* (second revision). DOI of this deposit: see `CITATION.cff`.
+Accompanies the manuscript submitted to *Scientific Reports* (second revision). Repository: https://github.com/VothanhHa-lab/HESS_AGS_MPC_reproducibility (clone: `gh repo clone VothanhHa-lab/HESS_AGS_MPC_reproducibility` or `git clone https://github.com/VothanhHa-lab/HESS_AGS_MPC_reproducibility.git`). An archived Zenodo DOI will be added to `CITATION.cff` with release v1.0.
 
 All results in the paper come from reduced-order simulation. Nothing here is measured hardware data.
 

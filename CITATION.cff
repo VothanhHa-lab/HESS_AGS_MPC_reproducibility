@@ -3,7 +3,7 @@ message: "If you use this package, please cite it as below."
 title: "Reproducibility package for 'Activation-grade-scheduled predictive control for battery-supercapacitor electric-vehicle energy management'"
 version: "1.0"
 date-released: "2026-12-08"
-doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/VothanhHa-lab/HESS_AGS_MPC_reproducibility"
 license: [MIT, CC-BY-4.0]
 authors:
   - family-names: "Vo"
