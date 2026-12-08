@@ -1,0 +1,5 @@
+The datasets in this deposit (driving-cycle inputs derived by the authors, per-step simulation logs,
+run summaries, tables and figures) are licensed under the Creative Commons Attribution 4.0 International
+licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+The HWFET and US06 speed traces originate from the NREL FASTSim cycle library (https://github.com/NREL/fastsim);
+see that repository for its terms.

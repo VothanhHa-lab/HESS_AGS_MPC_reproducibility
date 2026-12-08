@@ -1,0 +1,9 @@
+{
+  "WLTP": "d6f960e2fded87cfc272b756c462d78f531b82bb9e4dd6c87530429a64dcb2f2",
+  "UDDS": "78ef3688943867e1dc939276361376fc3fb6ee35406f59e06faa2d885a685462",
+  "HWFET": "c9ee8f28e35c23d0730b5d9128ffd0f3d598eeb960cc086a68e04dc9048114ab",
+  "US06": "8a0bd7fc38464b6456e60de41f4158fb5a523aa63b788c48272db7bf6e3967f4",
+  "host": "x86_64",
+  "python": "3.13.18",
+  "numpy": "2.5.3"
+}

@@ -1,0 +1,1 @@
+Controller nominal for every scenario. Plant-only Rb +20% and Csc -20%. Measured SC voltage standard deviation: 1 V; seed 2026.

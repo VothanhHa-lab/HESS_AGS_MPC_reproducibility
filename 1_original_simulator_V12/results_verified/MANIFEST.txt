@@ -1,0 +1,4 @@
+WLTP: SHA256 d6f960e2fded87cfc272b756c462d78f531b82bb9e4dd6c87530429a64dcb2f2
+UDDS: SHA256 78ef3688943867e1dc939276361376fc3fb6ee35406f59e06faa2d885a685462
+Controller: nominal HESSConfig for all scenarios; seed 2026
+Measured SC voltage standard deviation: 1 V; seed 2026; plant-only parameter mismatch.\nMeasured SC voltage standard deviation: 1 V; seed 2026; plant-only parameter mismatch.\n

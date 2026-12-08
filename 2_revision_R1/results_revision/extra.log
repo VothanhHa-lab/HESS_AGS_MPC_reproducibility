@@ -1,0 +1,3 @@
+  cycle  rms_ibat_a  vdc_rmse_v  terminal_sc_wh
+0  WLTP   18.928175    0.249945       13.554449
+1  UDDS   10.442419    0.222857        0.757695

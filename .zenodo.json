@@ -1,0 +1,15 @@
+{
+  "title": "Reproducibility package for \"Activation-grade-scheduled predictive control for battery-supercapacitor electric-vehicle energy management\"",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Simulator, controllers (M1-M6), driving-cycle inputs, campaign and analysis scripts, and all per-step outputs and run summaries behind the tables and figures of the manuscript submitted to Scientific Reports, plus an independent MATLAB/Simulink and Python re-implementation used to cross-check the simulator. All results are from reduced-order simulation.",
+  "creators": [
+    {"name": "Vo, Thanh Ha", "affiliation": "University of Transport and Communications, Hanoi, Vietnam", "orcid": "0000-0003-4023-260X"},
+    {"name": "Nguyen, Van Hai", "affiliation": "University of Transport and Communications, Hanoi, Vietnam"},
+    {"name": "Vo, Quang Vinh", "affiliation": "Electric Power University, Hanoi, Vietnam"},
+    {"name": "Nguyen, Duy Trung", "affiliation": "Electric Power University, Hanoi, Vietnam"}
+  ],
+  "keywords": ["electric vehicle", "hybrid energy storage", "battery-supercapacitor", "model predictive control", "energy management", "simulation"],
+  "license": "MIT",
+  "access_right": "open"
+}
